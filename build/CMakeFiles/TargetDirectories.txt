@@ -1,5 +1,0 @@
-/Users/dina/xxx/xxx/build/CMakeFiles/VibePrintStudio.dir
-/Users/dina/xxx/xxx/build/CMakeFiles/edit_cache.dir
-/Users/dina/xxx/xxx/build/CMakeFiles/rebuild_cache.dir
-/Users/dina/xxx/xxx/build/CMakeFiles/VibePrintStudio_autogen_timestamp_deps.dir
-/Users/dina/xxx/xxx/build/CMakeFiles/VibePrintStudio_autogen.dir
